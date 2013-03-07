@@ -1,1 +1,1 @@
-Welcome to the modest_themes wiki!
+開発当初のレポジトリは [Bitbucket](https://bitbucket.org/EnsekiTT/modest_themes) にあったがこちらに移動させました。
